@@ -1,0 +1,129 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My 4 Mini Games 🎮</title>
+  <style>
+    :root {
+      --bg: #0e1225;
+      --panel: #161a33;
+      --ink: #f0f0ff;
+      --muted: #9fa4c6;
+      --accent: #6a5cff;
+      --radius: 14px;
+      --shadow: 0 8px 24px rgba(0,0,0,.35);
+    }
+    body {
+      margin: 0;
+      font: 16px/1.5 system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header, footer {
+      text-align: center;
+      padding: 16px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    main {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      max-width: 1000px;
+      width: 100%;
+    }
+    .card {
+      background: var(--panel);
+      padding: 18px;
+      border-radius: var(--radius);
+      text-align: center;
+      box-shadow: var(--shadow);
+      transition: transform .2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card h2 { margin: 10px 0; }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,.3);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 My 4 Mini Games</h1>
+    <p>Choose a game and have fun!</p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <div class="card">
+        <h2>🍓 Cozy Catcher</h2>
+        <p>Catch fruits, dodge peppers. Simple but fun!</p>
+        <a href="Cozy Catcher.html" class="btn">Play</a>
+      </div>
+      <div class="card">
+        <h2>🎲 tank game</h2>
+        <p>Roll the dice and test your luck.</p>
+        <a href="2d4.html" class="btn">Play</a>
+      </div>
+      <div class="card">
+        <h2>🚀 Space Dodger</h2>
+        <p>Avoid asteroids and survive as long as you can.</p>
+        <a href="2d5.html" class="btn">Play</a>
+      </div>
+      <div class="card">
+        <h2>🐍 Snake Classic</h2>
+        <p>Eat apples, grow longer, don’t hit yourself!</p>
+        <a href="2d6.html" class="btn">Play</a>
+      </div>
+<div class="card">
+        <h2> <h1>🟩 Flappy Square</h1>
+</h2>
+        <p>Roll the dice and test your luck.</p>
+        <a href="2d7.html" class="btn">Play</a>
+      </div>
+<div class="card">
+        <h2>🎲 COMING 30-08-2025</h2>
+       
+        <a href="game2.html" class="btn">Play</a>
+      </div>
+<div class="card">
+        <h2>🎲 jump box</h2>
+        <p>Roll the dice and test your luck.</p>
+        <a href="2d8.html" class="btn">Play</a>
+      </div>
+<div class="card">
+        <h2>🎲COMING 30-08-2025</h2>
+        
+        <a href="game2.html" class="btn">Play</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 My Games Website
+  </footer>
+</body>
+</html>
